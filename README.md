@@ -1,2 +1,2 @@
 # Snake game
-be kellene fejezni
+be van fejezve
